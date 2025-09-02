@@ -18,11 +18,11 @@
 
 		<div class="right-section">
 			<div class="form-container">
-				<form class="login-form">
-					<input type="text" placeholder="Email or Phone Number">
-					<input type="password" placeholder="Password">
+				<form action="login.php" method="POST" class="login-form">
+					<input type="text" name="email" placeholder="Email or Phone Number">
+					<input type="password" name="password" placeholder="Password">
 
-					<button class="login-btn">Log In</button>
+					<button type="submit" class="login-btn">Log In</button>
 					<a href="#" class="forgot-password">Forgotten Password?</a>
 					<hr class="divider">
 					<button class="create-account-btn">Create New Account</button>
