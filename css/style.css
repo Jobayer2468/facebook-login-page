@@ -1,0 +1,106 @@
+body{
+	font-family: Arial, sans-serif;
+	background-color: #f0f2f5;
+	margin: 0;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	min-height: 100vh;
+}
+
+.main-container{
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	width: 980px;
+	padding: 20px;
+}
+
+.left-section{
+	width: 500px;
+}
+
+.left-section .logo{
+	color: #1877f2;
+	font-size: 60px;
+	font-weight: bold;
+	margin: 0;
+}
+
+.left-section .description{
+	font-size: 20px;
+	color: #1c1e21;
+	margin-top: 20px;
+}
+
+.right-section{
+	width: 400px;
+}
+
+.form-container{
+	background-color: #fff;
+	padding 20px;
+	border-radius: 8px;
+	box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1), 0 8px 16px rgba(0, 0, 0, 0.1);
+	text-align: center;
+}
+
+.login-form input{
+	width: 100%;
+	padding: 14px 16px;
+	margin-bottom: 15px;
+	border: 1px solid #dddfe2;
+	border-radiud: 6px;
+	box-sizing: border-box;
+	font-size: 16px;
+}
+
+.login-form button{
+	width: 100%;
+	padding: 14px 16px;
+	border: none;
+	border-radius: 6px;
+	font-size: 18px;
+	font-weight: bold;
+	cursor: pointer;
+	transition: background-color 0.3s;
+}
+
+.login-btn{
+	background-color: #1877f2;
+	color: #fff;
+}
+
+.login-btn:hover{
+	background-color: #166fe5;
+}
+
+.forgot-password{
+	display: block;
+	margin-top: 15px;
+	color: #1877f2;
+	text-decoration: none;
+	font-size: 14px;
+}
+
+.forgot-password:hover{
+	text-decoration: underline;
+}
+
+.divider{
+	border: none;
+	height: 1px;
+	background-color: #dadde1;
+	margin: 20px 0;
+}
+
+.create-account-btn{
+	background-color: #42b72a;
+	color: #fff;
+	font-size: 17px;
+}
+
+.create-account-btn:hover{
+	background-color: #36a420;
+}
+
